@@ -4,7 +4,7 @@ license="MIT"
 
 [[mods]]
 modId="minecolonies_guard_armor_type"
-version="${file.jarVersion}"
+version="${mod_version}"
 displayName="MineColonies Guard Armor Type"
 authors="Gabripouele"
 description='''
@@ -14,7 +14,7 @@ Adjusts MineColonies guard armor type requirements.
 [[dependencies.minecolonies_guard_armor_type]]
 modId="neoforge"
 type="required"
-versionRange="[21.1.203,)"
+versionRange="[21.1.172,)"
 ordering="NONE"
 side="BOTH"
 

@@ -5,7 +5,7 @@ NeoForge 1.21.1 mod project for MineColonies guard armor type behavior.
 ## Targets
 
 - Minecraft 1.21.1
-- NeoForge 21.1.203
+- NeoForge 21.1.172
 - ModDevGradle 2.0.78
 - Mod ID: `minecolonies_guard_armor_type`
 
