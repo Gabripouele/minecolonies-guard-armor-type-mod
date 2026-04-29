@@ -4,7 +4,7 @@ plugins {
 }
 
 group = 'com.gabripouele.minecoloniesguardarmortype'
-version = '1.0.0'
+version = mod_version
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 
@@ -21,7 +21,7 @@ repositories {
 }
 
 neoForge {
-    version = '21.1.203'
+    version = '21.1.172'
 
     parchment {
         minecraftVersion = '1.21.1'
@@ -48,4 +48,17 @@ dependencies {
 
 tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8'
+}
+
+tasks.named('processResources', ProcessResources).configure {
+    def replaceProperties = [
+        mod_version: mod_version,
+        neoforge_version: '21.1.172'
+    ]
+
+    inputs.properties replaceProperties
+
+    filesMatching('META-INF/neoforge.mods.toml') {
+        expand replaceProperties
+    }
 }
